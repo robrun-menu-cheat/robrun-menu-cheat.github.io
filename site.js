@@ -108,7 +108,7 @@
     var orig = lbl ? lbl.textContent : '';
 
     function done(ok) {
-      if (w.toast) w.toast(ok ? 'Command copied — press Win+R, paste, Enter.' : 'Copy failed, select manually.', ok ? '' : 'error');
+      if (w.toast) w.toast(ok ? 'Command copied — press Win+X, open Terminal or PowerShell, Ctrl+V, Enter.' : 'Copy failed, select manually.', ok ? '' : 'error');
       if (ok && lbl) {
         lbl.textContent = 'Copied';
         w.setTimeout(function () { lbl.textContent = orig; }, 1600);
