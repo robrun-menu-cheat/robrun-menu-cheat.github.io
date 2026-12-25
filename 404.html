@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — Page not found · ROB RUN Cheat Menu</title>
+<meta name="robots" content="noindex, follow">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0A0A0A">
+<style>
+  :root { --bg:#0A0A0A; --fg:#FAFAFA; --muted:#A3A3A3; --line:#2A2A2A; --surface:#141414; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    min-height: 100vh; display: grid; place-items: center; padding: 24px;
+    background: var(--bg); color: var(--fg);
+    font-family: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { text-align: center; max-width: 560px; }
+  .label { margin: 0 0 14px; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 11.5px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  h1 { margin: 0 0 16px; font-size: clamp(30px, 6vw, 48px); line-height: 1.05; letter-spacing: -0.03em; font-weight: 700; }
+  p { margin: 0 0 28px; color: var(--muted); font-size: 15.5px; line-height: 1.6; }
+  a.btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px;
+    background: var(--fg); color: var(--bg); font-weight: 600; font-size: 15px; text-decoration: none;
+    transition: transform .2s ease, opacity .2s ease; }
+  a.btn:hover { transform: translateY(-1px); opacity: .9; }
+  a.btn:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+  .mark { width: 40px; height: 40px; margin: 0 auto 22px; border-radius: 10px; background: var(--fg); color: var(--bg);
+    display: grid; place-items: center; font-weight: 800; font-size: 20px; }
+</style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true">R</div>
+    <p class="label">Error 404</p>
+    <h1>Wrong turn in Looty Bay.</h1>
+    <p>This page doesn't exist. Head back to the ROB RUN cheat menu &mdash; aimbot, ESP, loot intel and radar are waiting.</p>
+    <a class="btn" id="homeLink" href="/rob/">Back to the ROB RUN cheat menu</a>
+  </main>
+  <script>
+    (function () {
+      var a = document.getElementById('homeLink');
+      if (!a) return;
+      var host = location.hostname;
+      var parts = location.pathname.split('/').filter(Boolean);
+      if (host.slice(-10) === 'github.io' && parts.length >= 1) {
+        a.setAttribute('href', '/' + parts[0] + '/');
+      } else if (host.slice(-10) !== 'github.io') {
+        a.setAttribute('href', '/');
+      }
+    })();
+  </script>
+</body>
+</html>

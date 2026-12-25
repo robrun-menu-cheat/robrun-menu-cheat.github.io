@@ -1,0 +1,24 @@
+{
+  "name": "RobRun — ROB RUN Cheat Menu",
+  "short_name": "RobRun",
+  "description": "Undetected ROB RUN cheat menu: aimbot, silent aim, ESP, radar and loot ESP for Steam PC.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#0A0A0A",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "/rob/",
+  "lang": "en"
+}
